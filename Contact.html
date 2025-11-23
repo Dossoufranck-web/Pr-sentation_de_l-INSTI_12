@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link  rel="stylesheet" href="style3.css">
+</head>
+<body>
+      <fieldset>
+        <h1><img src="LOGO INSTI.png" alt="logo" class="logo">Institut National Supérieur<br> de Technologie<br> Industrielle (INSTI)</h1>
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html" class="btn-project">Accueil</a></li>
+                <li><a href="présentation_de_l'INSTI.html" class="btn-project">A propos</a></li>
+                <li><a href="Filière.html" class="btn-project">Filières</a></li>
+                <li><a href="Contact.html" class="btn-project">Contacts</a></li>
+            </ul>
+        </nav>
+    </fieldset>
+    <main >
+        <section id="contact" class="section">
+           <h2 class="section-title"><span>Contacter-nous</span></h2>
+            <br><br>
+            <form class="me_contacter" action="envoie_mail.php" method='POST'>
+
+                <label for="address_email">Address Email: </label>
+                <br><input type="email" name="address_email" id="address_email" placeholder="texte@gmail.com" required>
+               
+                <br><label for="telephone">Téléphone:</label>
+                <br><input type="tel" name="telephone" id="telephone" placeholder="Saisiser votre contact*" required>
+                
+                <br><label for="message">Message:</label>
+                <br><textarea id="message" name="message" rows="6" placeholder="Entrée votre méssage*" required></textarea>
+        
+                <br><button type="reset">Effacer</button> 
+                <br><button type="submit">Envoyer</button> 
+
+            </form>
+        </section>
+         <footer class="footer">
+              <p class="cont">Couriée: <a href="mailto:">insti@gmail.com</a>   |  
+                  Tel: <a href="tel:+229">0110011001</a></p>
+                <hr style="background: blue;">
+                  <p>&copy; 2025 Tous droits réservés. Conçu avec passion.
+              </p>
+          </footer>
+    </main>  
+    
+</body>
+</html>

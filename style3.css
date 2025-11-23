@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+      html, body {
+        width: 100%;
+        height: 100%;
+        font-family: "Poppins", sans-serif;
+        color: #333;
+        overflow-x: hidden;
+        background-color: rgb(179, 247, 248);
+        background-size: cover;
+        background-position: center;
+        overflow-x: hidden;
+      }
+
+       fieldset {
+        background-color: rgb(233, 231, 231);
+        padding: 1rem 2rem;
+        border: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      fieldset h1 {
+        display: flex;
+        font-size: 1.5rem;
+        color: #007bff;
+        align-items: center;
+        gap: 10px;
+
+      }
+
+      .logo {
+        width: 50px;
+        height: auto;
+        background-color: white;
+        border-radius: 50%;
+      }
+
+      nav ul {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        gap: 1rem;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: #3a3a3b;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #007bff;
+      }
+
+      .btn-project {
+          display: inline-block;
+          margin-top: 15px;
+          padding: 10px 20px;
+          background-color: rgb(233, 231, 231);
+          color: #007bff;
+          border-radius: 100px;
+          text-decoration: none;
+          font-weight: bold;
+          transition: background-color 0.3s ease, transform 0.3s;
+      }
+
+      .btn-project:hover {
+          color: white;
+          background-color: #007bff;
+          transform: translateY(-2px);
+      }
+
+      .section-title {
+            text-align: center;
+            font-size: 3rem;
+            color: #007bff;
+            margin-bottom: 30px;
+        }
+
+        .me_contacter {
+            border: solid rgb(129, 184, 204);
+            padding: 25px;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            margin: 40px auto;
+            font-family: Arial;
+            box-sizing: border-box;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            color: #007bff;
+        }
+
+        input {
+            
+            display: block;
+            margin-top: 8px;
+            width: 100%;
+            padding: 10px;
+            border: 1px solid white;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 1rem;
+            
+        }
+
+        textarea {
+            margin-top: 20px;
+            padding: 10px;
+            width: 100%;
+            border:none ;
+            border-radius: 15px;
+        }
+
+        button {
+            display: block;
+            margin-top: 10px;
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #007bff;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+            border-radius: 5px;
+            color: #007bff;
+            background-color: white;
+        }
+
+        button:hover {
+            color: white;
+            background-color: rgb(100, 150, 170);
+        }
+
+        h2 {
+            display: inline;
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+
+      .footer {
+            border-radius: 2rem;
+            background: #e4c69e;
+            color: rgb(55, 52, 52);
+            padding: 3rem ;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .footer a {
+            color: #0069d9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer p {
+            margin: 0.8rem 0;
+            font-size: 1rem;
+            line-height: 1.5rem;
+            word-wrap: break-word;
+        }
+
+        .footer hr {
+            margin: 1rem auto;
+            border: none;
+            border-top: 1px solid rgba(0,0,0,0.2);
+            width: 80%;
+        }
+
+        /* RESPONSIVE - Tablettes (768px et moins) */
+@media (max-width: 768px) {
+    fieldset {
+        padding: 1rem;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    fieldset h1 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .btn-project {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+        margin-top: 8px;
+    }
+
+    main {
+        padding: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .me_contacter {
+        padding: 20px;
+        border-radius: 8px;
+        margin: 30px auto;
+    }
+
+    label {
+        margin-top: 8px;
+        font-size: 0.95rem;
+    }
+
+    input {
+        padding: 8px;
+        font-size: 0.95rem;
+    }
+
+    textarea {
+        margin-top: 15px;
+        padding: 8px;
+        font-size: 0.95rem;
+    }
+
+    button {
+        padding: 8px;
+        font-size: 0.95rem;
+        margin-top: 8px;
+    }
+
+    .footer {
+        padding: 2rem 1rem;
+        border-radius: 1rem;
+    }
+
+    .footer p {
+        font-size: 0.95rem;
+    }
+
+    .footer hr {
+        width: 90%;
+    }
+}
+
+/* RESPONSIVE - Petits mobiles (480px et moins) */
+@media (max-width: 480px) {
+    fieldset {
+        padding: 0.8rem;
+    }
+
+    fieldset h1 {
+        font-size: 1rem;
+        gap: 5px;
+    }
+
+    .logo {
+        width: 40px;
+    }
+
+    nav ul {
+        gap: 0.5rem;
+        flex-direction: column;
+    }
+
+    .btn-project {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        margin-top: 8px;
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .me_contacter {
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px auto;
+        max-width: 100%;
+        border-width: 2px;
+    }
+
+    label {
+        margin-top: 8px;
+        font-size: 0.9rem;
+    }
+
+    input {
+        padding: 8px;
+        font-size: 0.9rem;
+        margin-top: 5px;
+    }
+
+    textarea {
+        margin-top: 12px;
+        padding: 8px;
+        font-size: 0.9rem;
+        rows: 5;
+    }
+
+    button {
+        padding: 8px;
+        font-size: 0.9rem;
+        margin-top: 8px;
+        border-width: 1.5px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    .footer {
+        padding: 1.5rem 1rem;
+        border-radius: 1rem;
+        margin-top: 1rem;
+    }
+
+    .footer p {
+        font-size: 0.85rem;
+        margin: 0.5rem 0;
+    }
+
+    .footer a {
+        font-size: 0.85rem;
+    }
+
+    .footer hr {
+        width: 95%;
+        margin: 0.8rem auto;
+    }
+
+    .cont {
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+}
